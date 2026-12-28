@@ -3,6 +3,13 @@ window.USEFUL_VERSION_LOG = {
   "app": "Mohon",
   "entries": [
     {
+      "version": "1.1",
+      "date": "2026-12-29",
+      "notes": [
+        "Easier to read: darker text on the tax line the seller pays"
+      ]
+    },
+    {
       "version": "1.0",
       "date": "2026-12-18",
       "notes": [
