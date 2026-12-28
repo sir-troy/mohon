@@ -3,6 +3,13 @@ window.USEFUL_VERSION_LOG = {
   "app": "Mohon",
   "entries": [
     {
+      "version": "1.2",
+      "date": "2026-12-29",
+      "notes": [
+        "Both PDF guides: Powered by line and a faint logo on every page"
+      ]
+    },
+    {
       "version": "1.1",
       "date": "2026-12-29",
       "notes": [
