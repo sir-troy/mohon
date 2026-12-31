@@ -3,6 +3,16 @@ window.USEFUL_VERSION_LOG = {
   "app": "Mohon",
   "entries": [
     {
+      "version": "1.3",
+      "date": "2026-12-31",
+      "notes": [
+        "Checklist that remembers where you are, 27 steps",
+        "Draw the lot from the title and get the area",
+        "Monthly payments and the real price for one square metre",
+        "Hectares, square feet, acres and square metres"
+      ]
+    },
+    {
       "version": "1.2",
       "date": "2026-12-29",
       "notes": [
